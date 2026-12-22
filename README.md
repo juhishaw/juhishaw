@@ -4,25 +4,7 @@
 
 </div>
 
-```text
-             ██████████████
-          ███████████████████            juhi@github
-         █████▓▒   ░░░▓████████          ───────────
-        ████▓░        ░▓████████         Role      Senior Software Engineer
-        ███▒░░░        ░▓████████        Years     8+ building for the web
-       ███▓▒▒░░░    ░░░░▒▓████████       Location  India
-      ███░░▒▒▒▒   ▒▒▒░░ ░▓████████       Uptime    on GitHub since June 2017
-      ██▒          ░▒▓▓▒░▒████████       Frontend  React · Angular · TypeScript
-     ▓█▓    ░░░░ ░      ░▒████████       Backend   Node.js · NestJS · MongoDB
-     ██░  ▒░   ░░       ░▓█████████      Cloud     AWS serverless
-     ██▒      ░░░░     ░▓█▒▒███████      Editor    Neovim
-    ▒███▒           ░░▒▓█▓▓▓███████      Focus     micro-frontends, performance,
-    ▓████▓▒░░░░░▒▒▒▒▓▓▓▓███████████                clean UI engineering
-█████████▓░▒▒░░▒▒▒▒▒░░▒████████████      Learning  AI/LLMs, system design
-████████▓░░░░   ░    ░▓███████████       Coffee    ████████░░ refill soon
-████████▒░          ░░▓███████████       Status    open to remote roles
-███████▓░░          ░▒██████████████
-```
+<img src="./assets/binary-portrait.svg" width="100%" alt="Portrait of Juhi Shaw drawn in zeros and ones, beside a terminal summary. Senior Software Engineer, 8+ years, India. Frontend: React, Angular, TypeScript. Backend: Node.js, NestJS, MongoDB. Cloud: AWS serverless. Focus: micro-frontends, performance, clean UI engineering. Learning: AI/LLMs and system design. Open to remote roles." />
 
 I'm Juhi, a Senior Software Engineer from India with 8+ years of experience across frontend and full-stack work. I build in Angular, React and TypeScript, with Node.js, NestJS and AWS serverless behind them. I care about how an interface is put together: clear module boundaries, fast pages, and UI that works from a keyboard as well as a mouse.
 
