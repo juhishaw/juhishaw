@@ -110,8 +110,6 @@ Remote frontend and full-stack roles. I'm based in India.
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=juhishaw&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=39d353" alt="GitHub stats for Juhi Shaw" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=juhishaw&amp;layout=compact&amp;langs_count=6&amp;exclude_repo=llm_engineering_mine,NgRxData,sass-projects,materialize-css,vgoventures-Website&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;icon_color=39d353" alt="Most used languages, excluding course repositories" />
 
-<img src="https://streak-stats.demolab.com/?user=juhishaw&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=39D353&amp;currStreakLabel=58A6FF&amp;sideLabels=C9D1D9&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;dates=8B949E" alt="GitHub contribution streak" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juhishaw/juhishaw/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/juhishaw/juhishaw/output/snake.svg" alt="A snake eating my contribution graph" />
